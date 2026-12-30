@@ -1,5 +1,7 @@
 #  Tapiko
 
+**Tapiko** on [Apple Store](https://apps.apple.com/gb/app/tapiko/id6786495916?itscg=30200&itsct=apps_box_link&mttnsubad=6786495916).
+
 This app uses an iPhone’s Apple Core NFC capabilities to read a Japanese PASMO or SUICA transit card and display its balance and history.
 The application does not write to cards or perform payments. It only reads card information and displays the stored balance and transaction history. It cannot modify, recharge, or otherwise change any PASMO or Suica cards. 
 
